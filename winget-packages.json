@@ -1,0 +1,45 @@
+{
+  "$schema": "https://aka.ms/winget-packages.schema.2.0.json",
+  "Sources": [
+    {
+      "SourceDetails": {
+        "Name": "winget",
+        "Argument": "https://cdn.winget.microsoft.com/cache",
+        "Identifier": "Microsoft.Winget.Source_8wekyb3d8bbwe",
+        "Type": "Microsoft.PreIndexed.Package"
+      },
+      "Packages": [
+        { "PackageIdentifier": "Anthropic.Claude" },
+        { "PackageIdentifier": "Google.Chrome.EXE" },
+        { "PackageIdentifier": "Google.GeminiDesktop" },
+        { "PackageIdentifier": "Google.Antigravity" },
+        { "PackageIdentifier": "Google.AntigravityIDE" },
+        { "PackageIdentifier": "OpenJS.NodeJS.LTS" },
+        { "PackageIdentifier": "Python.Python.3.14" },
+        { "PackageIdentifier": "PDFgear.PDFgear" },
+        { "PackageIdentifier": "Hashicorp.Vagrant" },
+        { "PackageIdentifier": "Oracle.VirtualBox" },
+        { "PackageIdentifier": "Valve.Steam" },
+        { "PackageIdentifier": "Microsoft.Office" },
+        { "PackageIdentifier": "Microsoft.PowerToys" },
+        { "PackageIdentifier": "Microsoft.WindowsTerminal" },
+        { "PackageIdentifier": "Microsoft.WSL" },
+        { "PackageIdentifier": "Microsoft.VCRedist.2015+.x64" },
+        { "PackageIdentifier": "Microsoft.VCRedist.2015+.x86" },
+        { "PackageIdentifier": "Microsoft.DotNet.DesktopRuntime.8" }
+      ]
+    },
+    {
+      "SourceDetails": {
+        "Name": "msstore",
+        "Argument": "https://storeedgefd.dsx.mp.microsoft.com/v9.0",
+        "Identifier": "StoreEdgeFD",
+        "Type": "Microsoft.Rest"
+      },
+      "Packages": [
+        { "PackageIdentifier": "XP8CBJ40XLBWKX" },
+        { "PackageIdentifier": "9WZDNCRFHWQT" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+    "buckets": [
+        { "Name": "main",   "Source": "https://github.com/ScoopInstaller/Main" },
+        { "Name": "extras", "Source": "https://github.com/ScoopInstaller/Extras" }
+    ],
+    "apps": [
+        { "Name": "7zip",                  "Source": "main" },
+        { "Name": "git",                   "Source": "main" },
+        { "Name": "innounp",               "Source": "main" },
+        { "Name": "dark",                  "Source": "main" },
+        { "Name": "exiftool",              "Source": "main" },
+        { "Name": "uv",                    "Source": "main" },
+        { "Name": "arduino",               "Source": "extras" },
+        { "Name": "bulk-crap-uninstaller", "Source": "extras" },
+        { "Name": "gimp",                  "Source": "extras" },
+        { "Name": "github",                "Source": "extras" },
+        { "Name": "kicad",                 "Source": "extras" },
+        { "Name": "localsend",             "Source": "extras" },
+        { "Name": "notion",                "Source": "extras" },
+        { "Name": "obsidian",              "Source": "extras" },
+        { "Name": "saturn",                "Source": "extras" },
+        { "Name": "vscode",                "Source": "extras" },
+        { "Name": "zen-browser",           "Source": "extras" }
+    ]
+}
